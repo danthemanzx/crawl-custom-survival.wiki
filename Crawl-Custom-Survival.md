@@ -5,7 +5,7 @@
 > **_Ghosts_** have the ability to possess mobs and monsters.
 
 ### Heroes
-> Purchase custom items and kits in /shop
+> Purchase custom items and kits using the [/shop](https://github.com/danthemanzx/crawl-custom-survival/wiki/Artifacts-&-Weapons) command
 > Heroes may lose their items upon disconnect
 > The goal of a Hero is to survive in a world full of monsters possess by ghosts. 
 
