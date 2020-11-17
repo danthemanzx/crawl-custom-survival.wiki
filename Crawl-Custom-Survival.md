@@ -1,4 +1,4 @@
-## Crawl Custom Survival
+## Crawl Custom Survival Gamemode
 ***
 > In this custom gamemode you play as either a **_Ghost_** or **_Hero_**.
 > **_Heroes_** must survive, for if they die they will become a **_Ghost_**.
