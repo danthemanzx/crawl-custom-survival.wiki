@@ -66,7 +66,7 @@ Toggles mob display model for ghosts. Often advised to enable this feature.
 ***
 ![](https://minecraftskinstealer.com/achievement/17/Server+Store/Custom+artifacts+%26+items)
 
-Heroes can purchase custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
+Heroes can purchase 50+ custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
 
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels.
 The Artifacts menu can be found in /shop in the top left corner
