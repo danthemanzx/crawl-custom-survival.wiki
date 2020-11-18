@@ -56,12 +56,6 @@ Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them.
 
 Activate a creatures ability by Sneaking and (Left) clicking.
 
-* **_/chunk_**
-Display world chunk information
-
-* **_/commands_**
-Opens gamemode command bar
-
 * **_/find, /f, /tpa_**
 Teleport to closest Hero
 > Optional Arguments: **/find [player]**
@@ -93,63 +87,15 @@ The Artifacts menu can be found in /shop in the top left corner
 
 ***
 
-![Rotten flesh replenishes hunger and grants strength. Inflicts hunger on it's victims.](https://lh4.googleusercontent.com/VPEcTMixIl6gRHir6HqYhFom_GotooQuW8dzZ3zTPGi6Rdi1OjtbP8ONAljsjixMmYXMMGWfnBev2t69UUGJc7KJX0g0rXVtuw8rbAOhlyyOZNgr-hKV=w1280)
-Rotten flesh replenishes hunger and grants strength. 10% chance to spawn with an iron sword
+![](https://lh4.googleusercontent.com/VPEcTMixIl6gRHir6HqYhFom_GotooQuW8dzZ3zTPGi6Rdi1OjtbP8ONAljsjixMmYXMMGWfnBev2t69UUGJc7KJX0g0rXVtuw8rbAOhlyyOZNgr-hKV=w1280)
+> Zombie villagers can use rotten flesh to replenish hunger and gain strength. Inflicts hunger upon it's victims
 
-![Has the ability to EXPLODE!](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280)
-Has the ability to explode!
+![](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280)
+
+> Creepers have the unique ability to explode (_but only once!_)
 
 ![](https://lh4.googleusercontent.com/9FJVQ3EXwEynxHaziMuShGSXySb0XTZnDxUbYIEdGLPWNsSxsN2YD1hoKSvQ0GlZvSiSWCP3=w1280)
-Rotten replenishes hunger and grants strength. 10% chance to spawn with an iron axe
 
+> Rotten replenishes hunger and grants strength. 10% chance to spawn with an iron axe
 
-Spawns with bow / arrows with a 10% chance to get a pickaxe
-
-
-Speed and fire resistance. Spawns with a golden sword
-
-
-Has the ability to fly and shoot fireballs
-
-
-Rotten flesh grants strength and restores hunger. 10% chance of spawning with an iron spade
-
-
-Has the ability to breaathe under water with lots of hp
-
-
-Jump boost. Spawns a baby upon death
-
-
-Ability to fly and shoot fireballs
-
-
-Has the ability to breaathe under water with lots of hp
-
-
-The ender man can teleport spontaneously, pick up and place certain blocks, and lots of hp.
-
-
-Gives poison and can shoot a web
-
-
-Spawns with a crossbow / arrows
-
-
-Lots of hp and he can ram people!
-
-
-Can sting and give poison but kills you in the process
-
-
-Can breathe water. 10% chance of spawning with a trident
-
-
-Has speed and the ability to shoot a web
-
-
-Jump boost, fire resistance.
-
-
-Spawns with a stone sword and bow / arrows
 ***
