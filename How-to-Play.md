@@ -1,4 +1,6 @@
 ![](https://lh6.googleusercontent.com/7ZGuvFsw2luUO54x-0I7jrO6cu9AOvqt8BIaXv-bNpBvY-q3VFjhCnw1yuU4aIGFETrD8tUpWA=w16383)
+![](https://minecraftskinstealer.com/achievement/26/Heroes/playing+as+a+Hero)
+![](https://minecraftskinstealer.com/achievement/4/Ghosts/playing+as+a+Ghost)
 ## Crawl Custom Survival Gamemode
 ***
 With this gamemode players will play as either a Hero or a Ghost. Ghosts play in spectator mode and control mobs and bosses. Heroes must make it to The End and slay the Ender Dragon to be rewarded Champion.
