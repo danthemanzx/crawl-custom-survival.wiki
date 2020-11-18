@@ -41,6 +41,7 @@ Opens up the store menu GUI
 
 ***
 ![](https://minecraftskinstealer.com/achievement/17/Hero+Store/purchase+custom+items)
+
 Heroes can purchase custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
 
 ***
