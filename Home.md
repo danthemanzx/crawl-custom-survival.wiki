@@ -3,7 +3,7 @@
 ***
 [Minecraft 1.16.3 JE](https://discord.gg/7e7ZK4g) **|**
 [Server Discord](https://discord.gg/7e7ZK4g) **|**
-[Report Issues Here](https://github.com/danthemanzx/crawl-custom-survival/issues) **|**
+[Report Issues](https://github.com/danthemanzx/crawl-custom-survival/issues) **|**
 [Server Project](https://github.com/danthemanzx/crawl-custom-survival/projects)
 
 ***
@@ -38,6 +38,10 @@ Opens up the spell recipes GUI
 Teleports player to Spawn location. Costs one ender pearl for Heroes
 * **_/store, /shop_**
 Opens up the store menu GUI
+
+***
+![](https://minecraftskinstealer.com/achievement/17/Hero+Store/purchase+custom+items)
+Heroes can purchase custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
 
 ***
 ![](https://minecraftskinstealer.com/achievement/4/Ghosts/playing+as+a+Ghost)
