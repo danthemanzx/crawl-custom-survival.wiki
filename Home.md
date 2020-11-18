@@ -40,11 +40,6 @@ Teleports player to Spawn location. Costs one ender pearl for Heroes
 Opens up the store menu GUI
 
 ***
-![](https://minecraftskinstealer.com/achievement/17/Hero+Store/purchase+custom+items)
-
-Heroes can purchase custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
-
-***
 ![](https://minecraftskinstealer.com/achievement/4/Ghosts/playing+as+a+Ghost)
 
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
@@ -69,11 +64,11 @@ Opens up the store menu GUI. Click the top left corner to access **Artifacts**
 Toggles mob display model for ghosts. Often advised to enable this feature.
 
 ***
-![](https://minecraftskinstealer.com/achievement/16/Ghost+Artifacts/bosses+%26+upgrades)
+![](https://minecraftskinstealer.com/achievement/17/Store+and+Artifacts/custom+items+%26+bosses)
+
+Heroes can purchase custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely. 
 
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels.
 The Artifacts menu can be found in /shop in the top left corner
-
-***
 
 ***
