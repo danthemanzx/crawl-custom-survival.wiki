@@ -11,8 +11,6 @@ Heroes must make it to The End to slay the Ender Dragon. The player to retrieve 
 
 Craft spells using the /recipes command and purchase custom items and kits using the /shop command
 
-
-
 ***
 ### Ghosts
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
@@ -23,30 +21,43 @@ Activate a creatures ability by Sneaking and (Left) clicking.
 
 Hide your mob model using the /view command and teleport to Heroes using the /find command
 
+***
 ### Bosses & Ghost Artifacts
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels.
 The Artifacts menu can be found in /shop in the top left corner
 
-## _/chunk_
+***
+## Gamemode Commands
+***
+### _/chunk_
 Display world chunk information
 > Optional Arguments: /chunk [add/remove] [player]
-## _/commands_
+***
+### _/commands_
 Opens gamemode command bar
-## _/find, /f, /tpa_
+***
+### _/find, /f, /tpa_
 Teleport to nearest Hero
 > Optional Arguments: /find [player]
-## _/ghost, /spectate, /s_
+***
+### _/ghost, /spectate, /s_
 Turns player into a ghost (spectator mode)
-## _/help, /h_
+***
+### _/help, /h_
 > Optional Arguments: /help [2]
-## _/home_
+***
+### _/home_
 Teleports player to their bed
-## _/player, /play_
+***
+### _/player, /play_
 Turn player into a Hero (Survival Mode)
-## _/players_
+***
+### _/players_
 Lists current Heroes
-## _/spawn_
+***
+### _/spawn_
 Teleports player to Spawn location
 > Optional Arguments: /spawn [1/2/random]
-## _/view_
+***
+### _/view_
 Toggles mob display model for ghosts
