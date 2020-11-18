@@ -93,4 +93,63 @@ The Artifacts menu can be found in /shop in the top left corner
 
 ***
 
+![](https://lh6.googleusercontent.com/D-amBsOJWVlpsAi6hO1oOyLcYr72FcByiji2glTlCKzHRHg3Bc97oF7DP8gO6-Qvxs2kFVJDz6O-T907_bg2VNKRhMTRPVX0GrvpLQ3xs8eCF74hBjB-=w1280)
+Rotten flesh replenishes hunger and grants strength. 10% chance to spawn with an iron sword
+
+![](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280)
+Has the ability to explode!
+
+![](https://lh4.googleusercontent.com/9FJVQ3EXwEynxHaziMuShGSXySb0XTZnDxUbYIEdGLPWNsSxsN2YD1hoKSvQ0GlZvSiSWCP3=w1280)
+Rotten replenishes hunger and grants strength. 10% chance to spawn with an iron axe
+
+
+Spawns with bow / arrows with a 10% chance to get a pickaxe
+
+
+Speed and fire resistance. Spawns with a golden sword
+
+
+Has the ability to fly and shoot fireballs
+
+
+Rotten flesh grants strength and restores hunger. 10% chance of spawning with an iron spade
+
+
+Has the ability to breaathe under water with lots of hp
+
+
+Jump boost. Spawns a baby upon death
+
+
+Ability to fly and shoot fireballs
+
+
+Has the ability to breaathe under water with lots of hp
+
+
+The ender man can teleport spontaneously, pick up and place certain blocks, and lots of hp.
+
+
+Gives poison and can shoot a web
+
+
+Spawns with a crossbow / arrows
+
+
+Lots of hp and he can ram people!
+
+
+Can sting and give poison but kills you in the process
+
+
+Can breathe water. 10% chance of spawning with a trident
+
+
+Has speed and the ability to shoot a web
+
+
+Jump boost, fire resistance.
+
+
+Spawns with a stone sword and bow / arrows
 ***
