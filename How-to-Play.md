@@ -1,14 +1,17 @@
 ## Crawl Custom Survival Gamemode
 ***
-In this custom gamemode you play as either a **_Ghost_** or **_Hero_**.
-**_Heroes_** must survive, for if they die they will become a **_Ghost_**.
-**_Ghosts_** have the ability to possess mobs and monsters.
+With this gamemode players will play as either a Hero or a Ghost. Ghosts play in spectator mode and control mobs and bosses. Heroes must make it to The End and slay the Ender Dragon to be rewarded Champion.
 
 ***
 ### Heroes
-Heroes must survive in a world of Ghosts long enough to slay the Ender Dragon. Heroes will become a Ghost after death.
-Purchase custom items and kits using the [/shop](https://github.com/danthemanzx/crawl-custom-survival/wiki/Artifacts-&-Weapons) command
-Heroes may lose their items upon disconnect
+
+If a player dies(or disconnects) as a Hero, they will become a Ghost, and the Hero slot is given to another player.
+
+Heroes must make it to The End to slay the Ender Dragon. The player to retrieve the Egg will be rewarded champion
+
+Craft spells using the /recipes command and purchase custom items and kits using the /shop command
+
+
 
 ***
 ### Ghosts
