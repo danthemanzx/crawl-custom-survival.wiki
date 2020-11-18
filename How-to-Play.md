@@ -15,14 +15,13 @@ Craft spells using the /recipes command and purchase custom items and kits using
 
 ***
 ### Ghosts
-The goal of a ghost is to take a Hero's place by killing him. The slain hero will become a ghost and you will gain his inventory.
+Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
+
 Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them.
 
-Activate a creatures ability by Sneaking while (Left) clicking if applicable.
+Activate a creatures ability by Sneaking and (Left) clicking.
 
-Hide your mob model using the /view command
-
-Teleport to Heroes using the /find command
+Hide your mob model using the /view command and teleport to Heroes using the /find command
 
 ### Bosses & Ghost Artifacts
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels.
