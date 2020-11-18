@@ -11,7 +11,7 @@
 With this gamemode players will play as either a Hero or a Ghost. Ghosts play in spectator mode and control mobs and bosses. Heroes must make it to The End and slay the Ender Dragon to be rewarded Champion.
 
 ***
-![](https://minecraftskinstealer.com/achievement/35/Heroes/Up+to+10+heroes)
+![](https://minecraftskinstealer.com/achievement/35/Heroes/Up+to+10+Heroes)
 
 If a player dies(or disconnects) as a Hero, they will become a Ghost, and their Hero slot (and inventory) is given to another player.
 
@@ -40,7 +40,7 @@ Teleports player to Spawn location. Costs one ender pearl for Heroes
 Opens up the store menu GUI
 
 ***
-![](https://minecraftskinstealer.com/achievement/4/Ghosts/Up+to+10+Ghosts)
+![](https://minecraftskinstealer.com/achievement/4/Ghosts/Up+to+30+Ghosts)
 
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
 
