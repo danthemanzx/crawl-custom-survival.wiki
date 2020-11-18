@@ -5,7 +5,7 @@ With this gamemode players will play as either a Hero or a Ghost. Ghosts play in
 ***
 ### Heroes
 
-If a player dies(or disconnects) as a Hero, they will become a Ghost, and the Hero slot is given to another player.
+If a player dies(or disconnects) as a Hero, they will become a Ghost, and their Hero slot (and inventory) is given to another player.
 
 Heroes must make it to The End to slay the Ender Dragon. The player to retrieve the Egg will be rewarded champion
 
@@ -25,3 +25,28 @@ Hide your mob model using the /view command and teleport to Heroes using the /fi
 
 ### Bosses & Ghost Artifacts
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels.
+The Artifacts menu can be found in /shop in the top left corner
+
+## _/chunk_
+Display world chunk information
+> Optional Arguments: /chunk [add/remove] [player]
+## _/commands_
+Opens gamemode command bar
+## _/find, /f, /tpa_
+Teleport to nearest Hero
+> Optional Arguments: /find [player]
+## _/ghost, /spectate, /s_
+Turns player into a ghost (spectator mode)
+## _/help, /h_
+> Optional Arguments: /help [2]
+## _/home_
+Teleports player to their bed
+## _/player, /play_
+Turn player into a Hero (Survival Mode)
+## _/players_
+Lists current Heroes
+## _/spawn_
+Teleports player to Spawn location
+> Optional Arguments: /spawn [1/2/random]
+## _/view_
+Toggles mob display model for ghosts
