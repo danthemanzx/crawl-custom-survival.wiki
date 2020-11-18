@@ -15,35 +15,25 @@ If a player dies(or disconnects) as a Hero, they will become a Ghost, and their 
 
 Heroes must make it to The End to slay the Ender Dragon. The player to retrieve the Egg will be rewarded champion
 
-Craft spells using the /recipes command and purchase custom items and kits using the /shop command
-
 * **_/chest_**
 Opens up the player's ender chest. Costs one ender pearl for Heroes.
-
-* **_/chunk_**
-Display world chunk information
-> Optional Arguments: **/chunk [add/remove] [player]**
-
+* **_/chunk (add/remove) (player)_**
+Display world chunk information such as chunk id, owner, players allowed, and access allowed.
+Optional arguments to add or remove players access
 * **_/commands_**
-Opens gamemode command bar
-
-* **_/find, /f, /tpa_**
-Teleport to players. Costs one ender pearl for Heroes.
-> Optional Arguments: **/find [player]**
-
+Opens gamemode command bar GUI with clickable menu
+* **_/find (player), /f, /tpa_**
+Teleport to the closest Hero by default. Optional argument to teleport to a specific player. Costs one ender pearl for Heroes.
 * **_/ghost, /spectate, /s_**
-Turns player into a ghost (spectator mode)
-
-* **_/help, /h_**
-> Optional Arguments: **/help [2]**
-
+Turns player into a ghost (spectator mode). Limited use for Heroes.
+* **_/help (2), /h_**
+/help 2 Opens a text menu of all commands
 * **_/home_**
-Teleports player to their bed. Costs one ender pearl for Heroes.
-
-* **_/spawn_**
+Teleports player to their bed's location. Costs one ender pearl for Heroes.
+* **_/recipes_**
+Opens up the spell recipes GUI
+* **_/spawn, /spawn (1/2/random)_**
 Teleports player to Spawn location. Costs one ender pearl for Heroes
-> Optional Arguments: **/spawn [1/2/random]**
-
 * **_/store, /shop_**
 Opens up the store menu GUI
 
@@ -56,28 +46,22 @@ Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them.
 
 Activate a creatures ability by Sneaking and (Left) clicking.
 
-* **_/find, /f, /tpa_**
-Teleport to closest Hero
-> Optional Arguments: **/find [player]**
-
-* **_/help, /h_**
-> Optional Arguments: **/help [2]**
-
+* **_/commands_**
+Opens gamemode command bar GUI with clickable menu
+* **_/find (player), /f, /tpa_**
+Teleport to the closest Hero by default. Optional argument to teleport to a specific player. Costs one ender pearl for Heroes.
+* **_/help (2), /h_**
+/help 2 Opens a text menu of all commands
 * **_/player, /play_**
 Turn player into a Hero (Survival Mode)
-
 * **_/players_**
 Lists current Heroes
-
-* **_/spawn_**
-Teleports player to Spawn location.
-> Optional Arguments: **/spawn [1/2/random]**
-
+* **_/spawn, /spawn (1/2/random)_**
+Teleports player to Spawn location. Costs one ender pearl for Heroes
 * **_/store, /shop_**
-Opens up the store menu GUI
-
+Opens up the store menu GUI. Click the top left corner to access **Artifacts**
 * **_/view_**
-Toggles mob display model for ghosts
+Toggles mob display model for ghosts. Often advised to enable this feature.
 
 ***
 ![](https://minecraftskinstealer.com/achievement/16/Ghost+Artifacts/bosses+%26+upgrades)
@@ -86,12 +70,5 @@ Ghosts can spawn monster bosses and upgrade them using artifacts that cost exper
 The Artifacts menu can be found in /shop in the top left corner
 
 ***
-
-![](https://lh4.googleusercontent.com/VPEcTMixIl6gRHir6HqYhFom_GotooQuW8dzZ3zTPGi6Rdi1OjtbP8ONAljsjixMmYXMMGWfnBev2t69UUGJc7KJX0g0rXVtuw8rbAOhlyyOZNgr-hKV=w1280)
-> Zombie villagers can use rotten flesh to replenish hunger and gain strength. Inflicts hunger upon it's victims
-
-![](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280) > Creepers have the unique ability to explode (_but only once!_)
-
-![](https://lh4.googleusercontent.com/9FJVQ3EXwEynxHaziMuShGSXySb0XTZnDxUbYIEdGLPWNsSxsN2YD1hoKSvQ0GlZvSiSWCP3=w1280) > Rotten replenishes hunger and grants strength. 10% chance to spawn with an iron axe
 
 ***
