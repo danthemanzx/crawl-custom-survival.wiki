@@ -93,10 +93,10 @@ The Artifacts menu can be found in /shop in the top left corner
 
 ***
 
-![](https://lh6.googleusercontent.com/D-amBsOJWVlpsAi6hO1oOyLcYr72FcByiji2glTlCKzHRHg3Bc97oF7DP8gO6-Qvxs2kFVJDz6O-T907_bg2VNKRhMTRPVX0GrvpLQ3xs8eCF74hBjB-=w1280)
+![Rotten flesh replenishes hunger and grants strength. Inflicts hunger on it's victims.](https://lh4.googleusercontent.com/VPEcTMixIl6gRHir6HqYhFom_GotooQuW8dzZ3zTPGi6Rdi1OjtbP8ONAljsjixMmYXMMGWfnBev2t69UUGJc7KJX0g0rXVtuw8rbAOhlyyOZNgr-hKV=w1280)
 Rotten flesh replenishes hunger and grants strength. 10% chance to spawn with an iron sword
 
-![](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280)
+![Has the ability to EXPLODE!](https://lh6.googleusercontent.com/BjluBHytiTuy-8YczJPpmAUM6xWt-aCxwbG439b7PGCt1xzws8QVGmLiUCkB6aRevtV9Zb0=w1280)
 Has the ability to explode!
 
 ![](https://lh4.googleusercontent.com/9FJVQ3EXwEynxHaziMuShGSXySb0XTZnDxUbYIEdGLPWNsSxsN2YD1hoKSvQ0GlZvSiSWCP3=w1280)
