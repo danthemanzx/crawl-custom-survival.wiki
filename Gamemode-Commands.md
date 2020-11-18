@@ -1,23 +1,23 @@
-## /chunk
+## _/chunk_
 Display world chunk information
 > Optional Arguments: /chunk [add/remove] [player]
-## /commands
+## _/commands_
 Opens gamemode command bar
-## /find, /f, /tpa
+## _/find, /f, /tpa_
 Teleport to nearest Hero
 > Optional Arguments: /find [player]
-## /ghost, /spectate, /s
+## _/ghost, /spectate, /s_
 Turns player into a ghost (spectator mode)
-## /help, /h
+## _/help, /h_
 > Optional Arguments: /help [2]
-## /home
+## _/home_
 Teleports player to their bed
-## /player, /play
+## _/player, /play_
 Turn player into a Hero (Survival Mode)
-## /players
+## _/players_
 Lists current Heroes
-## /spawn
+## _/spawn_
 Teleports player to Spawn location
 > Optional Arguments: /spawn [1/2/random]
-## /view
+## _/view_
 Toggles mob display model for ghosts
