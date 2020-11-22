@@ -8,21 +8,24 @@
   <p align="center">
     Minecraft 1.16.3 Java Edition
     <br>
-    <a href="wiki.crawl-survival.com">Report bug</a>
+    <a href="/#custom-gamemode">Custom Gamemode</a>
     ·
-    <a href="wiki.crawl-survival.com">Request feature</a>
+    <a href="/#craftable-spells">Craftable Spells</a>
      ·
-    <a href="wiki.crawl-survival.com">Discord</a>
+    <a href="/#hero-commands">Hero Commands</a>
      ·
-    <a href="Vote">Paypal</a>
+    <a href="/#ghost-commands">Ghost Commands</a>
   </p>
 </p>
+<p align="center">
+<img src="http://status.mclive.eu/Crawl%20Custom%20Survival/play.crawl-survival.com/25565/banner.png">
 
 ***
 ### Custom Gamemode
 With this gamemode players will play as either a Hero or a Ghost. Ghosts play in spectator mode and control mobs and bosses. Heroes must make it to The End and slay the Ender Dragon to be rewarded Champion.
 
 ***
+
 ![](https://minecraftskinstealer.com/achievement/35/Heroes/Up+to+10+Heroes)
 
 If a player dies(or disconnects) as a Hero, they will become a Ghost, and their Hero slot (and inventory) is given to another player.
@@ -87,3 +90,4 @@ The Artifacts menu can be found in /shop in the top left corner
 ![](https://minecraftskinstealer.com/achievement/19/Craftable+Spells/Using+craftable+spells)
 
 Heroes can craft custom spells using raw materials bound with paper or books. Pull up the crafting recipes in game using the /recipes command. Once a spell is crafted, right click whilst in your hand to activate.
+
