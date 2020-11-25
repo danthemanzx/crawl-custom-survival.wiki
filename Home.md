@@ -5,7 +5,7 @@
 
 ***
 
-[Home](https://www.crawl-survival.com) · [Discord](https://www.crawl-survival.com/discord/) · [Github](https://www.crawl-survival.com/issues/) · [Server Status](https://www.crawl-survival.com/wiki/#server-status) · [Paypal](https://www.crawl-survival.com/paypal)
+[Gamemode Wiki](https://www.crawl-survival.com/wiki) · [Discord](https://www.crawl-survival.com/discord/) · [Github](https://www.crawl-survival.com/issues/) · [Server Status](https://www.crawl-survival.com/wiki/#server-status) · [Paypal](https://www.crawl-survival.com/paypal)
 
 Crawl Custom Survival Server features a custom gamemode in which players must play as a **`Ghost`** or **`Hero`**.
 
