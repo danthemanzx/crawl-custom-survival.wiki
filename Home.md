@@ -1,20 +1,14 @@
-<p align="center">
-<a href="https://www.crawl-survival.com/">
-<img src="https://www.crawl-survival.com/assets/server-icon.png?raw=true" alt="Crawl Custom Survival Wiki"></a>
-<h1 align="center">Crawl Custom Survival Server</h1></p>
-<h2 align="center"><em>play.crawl-survival.com</em></h2>
-<p align="center">
-<a href="https://www.crawl-survival.com">Home</a>
-·
-<a href="https://www.crawl-survival.com/discord/">Discord</a>
-·
-<a href="https://www.crawl-survival.com/issues/">Github</a>
-·
-<a href="https://www.crawl-survival.com/wiki/#server-status">Server Status</a>
-·
-<a href="https://www.crawl-survival.com/paypal">Paypal</a>
-</p>
-<h2 align="center"><em>Crawl Custom Survival Server</em></h2>
-<p align="center">
-Server updates will be listed here and displayed <a href="https://www.crawl-survival.com/">crawl-survival.com/about</a>
-<p>
+[![Crawl Custom Survival Wiki](https://www.crawl-survival.com/assets/server-icon.png?raw=true)](https://www.crawl-survival.com/)
+
+Crawl Custom Survival Server
+============================
+
+_play.crawl-survival.com_
+-------------------------
+
+[Home](https://www.crawl-survival.com) · [Discord](https://www.crawl-survival.com/discord/) · [Github](https://www.crawl-survival.com/issues/) · [Server Status](https://www.crawl-survival.com/wiki/#server-status) · [Paypal](https://www.crawl-survival.com/paypal)
+
+_Crawl Custom Survival Server_
+------------------------------
+
+Server updates will be listed here and displayed [crawl-survival.com/about](https://www.crawl-survival.com/)
