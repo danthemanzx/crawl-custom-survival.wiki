@@ -1,6 +1,6 @@
 ---
 permalink: /wiki
-layout: default
+layout: wikiPage
 header: _Sidebar.md
 ---
 
