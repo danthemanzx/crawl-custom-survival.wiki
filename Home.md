@@ -14,7 +14,5 @@
 ·
 <a href="https://www.crawl-survival.com/paypal">Paypal</a>
 </p>
-<h2 align="center"><em>Crawl Custom Survival Wiki</em></h2>
-<p align="center">
+### Crawl Custom Survival Wiki
 Server updates will be posted here and displayed [here](https://www.crawl-survival.com/about)
-</p>
