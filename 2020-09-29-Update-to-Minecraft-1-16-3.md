@@ -1,3 +1,6 @@
+---
+layout: post
+---
 ## Crawl Custom Survival Update 2.0
 ### New Features:
 - Server Updated to Minecraft 1.16.3
