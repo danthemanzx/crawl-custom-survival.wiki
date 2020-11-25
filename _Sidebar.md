@@ -7,6 +7,7 @@
   <h2 align="center"><em>play.crawl-survival.com</em></h2>
   </a>
   <p align="center">
+    Minecraft 1.16.3 Java Edition
     <br>
     <a href="#hero-commands">Commands</a>
      ·
