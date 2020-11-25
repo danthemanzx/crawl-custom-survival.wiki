@@ -9,12 +9,12 @@
   </a>
   <p align="center">
     <br>
-    <a href="https://www.crawl-survival.com/wiki/#hero-commands">Commands</a>
+    <a href="/#hero-commands">Commands</a>
      ·
-    <a href="https://www.crawl-survival.com/wiki/#craftable-spells">Craftable Spells</a>
+    <a href="/#craftable-spells">Craftable Spells</a>
      ·
-	<a href="https://www.crawl-survival.com/wiki/mobs-artifacts/">Mobs & Artifacts</a>
+	<a href="/#mob-artifacts/">Mobs & Artifacts</a>
 	 ·
-    <a href="https://www.crawl-survival.com/wiki/#server-status">Server Status</a>
+    <a href="/#server-status">Server Status</a>
   </p>
 </p>
