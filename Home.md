@@ -16,4 +16,4 @@
 </p>
 
 ### Crawl Custom Survival Wiki
-Server updates will be posted here and displayed ![here](https://www.crawl-survival.com/about)
+Server updates will be posted here and displayed @ https://www.crawl-survival.com/about
