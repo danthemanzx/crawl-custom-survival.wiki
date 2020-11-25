@@ -2,7 +2,8 @@
 
 ## Crawl Custom Survival Server
 ### play.crawl-survival.com
--------------------------
+
+***
 
 [Home](https://www.crawl-survival.com) · [Discord](https://www.crawl-survival.com/discord/) · [Github](https://www.crawl-survival.com/issues/) · [Server Status](https://www.crawl-survival.com/wiki/#server-status) · [Paypal](https://www.crawl-survival.com/paypal)
 
