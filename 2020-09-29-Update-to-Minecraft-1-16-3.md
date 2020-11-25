@@ -22,8 +22,21 @@ layout: post
 - Add / Remove other players from your chunk with /chunk <add/remove> <player>
 
 ### Improvements:
-- Store GUI improved
-- Custom Items and store functions reworked for a much better performance
-- Ghost Morph functions reworked for much better performance
-- Ghosts will now recieve all drops/held items/armor from targeted mobs
-- Rotten flesh now also increases mining speed for ghosts
+-Store GUI improved
+-Custom Items and store functions reworked for a much better performance
+-Ghost Morph functions reworked for much better performance
+-Ghosts will now recieve all drops/held items/armor from targeted mobs
+-Rotten flesh now also increases mining speed for ghosts
+
+### Features Removed:
+- Stats command removed
+- Bugs command removed. Report to #🐛│bugs-and-suggestions 
+
+
+### Upcoming Features:
+- Mob Bosses that will spawn once a certain level is met by heroes
+- Ghosts will recieve increased attack damage per set of armor for Heroes
+- Ghosts will soon be allowed to ride mobs/monsters/and even other ghosts (ADDED BUT IN TESTING)
+
+### Known bugs:
+- Enderman get turned facing the wrong way when teleporting
