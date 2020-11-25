@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.crawl-survival.com/">
-    <img src="https://www.crawl-survival.com/assets/server-icon.png?raw=true" alt="Crawl Custom Survival Wiki">
+    <img align="center" src="https://www.crawl-survival.com/assets/server-icon.png?raw=true" alt="Crawl Custom Survival Wiki">
   </a>
 
   <h1 align="center">Crawl Custom Survival</h1>
