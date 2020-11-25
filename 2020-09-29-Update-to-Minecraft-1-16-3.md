@@ -22,11 +22,11 @@ layout: post
 - Add / Remove other players from your chunk with /chunk <add/remove> <player>
 
 ### Improvements:
--Store GUI improved
--Custom Items and store functions reworked for a much better performance
--Ghost Morph functions reworked for much better performance
--Ghosts will now recieve all drops/held items/armor from targeted mobs
--Rotten flesh now also increases mining speed for ghosts
+- Store GUI improved
+- Custom Items and store functions reworked for a much better performance
+- Ghost Morph functions reworked for much better performance
+- Ghosts will now recieve all drops/held items/armor from targeted mobs
+- Rotten flesh now also increases mining speed for ghosts
 
 ### Features Removed:
 - Stats command removed
