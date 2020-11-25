@@ -16,5 +16,5 @@
 </p>
 <h2 align="center"><em>Crawl Custom Survival Server</em></h2>
 <p align="center">
-Server updates will be listed here and displayed @ https://www.crawl-survival.com/about
+Server updates will be listed here and displayed @ <a href="https://www.crawl-survival.com/"></a>
 <p>
