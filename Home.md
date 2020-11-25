@@ -10,4 +10,4 @@ Crawl Custom Survival Server features a custom gamemode in which players must pl
 
 **`Ghosts`** spawn in spectator mode with the ability to possess mobs and summon bosses. If a Ghost is able to kill a Hero, they will swap places; and the fallen Hero will become a Ghost! **`Heroes`** must make it to The End and slay the **`Ender Dragon`** to claim their spot as a champion! Heroes are able to purchase custom weapons and craft spells.
 
-Server updates will be listed here and displayed [crawl-survival.com/about](https://www.crawl-survival.com/)
+Server updates will be displayed at [crawl-survival.com/about](https://www.crawl-survival.com/)
