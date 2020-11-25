@@ -9,12 +9,12 @@
   </a>
   <p align="center">
     <br>
-    <a href="/#hero-commands">Commands</a>
+    <a href="#hero-commands">Commands</a>
      ·
-    <a href="/#craftable-spells">Craftable Spells</a>
+    <a href="#craftable-spells">Craftable Spells</a>
      ·
-	<a href="/#mob-artifacts/">Mobs & Artifacts</a>
+	<a href="#mob-artifacts/">Mobs & Artifacts</a>
 	 ·
-    <a href="/#server-status">Server Status</a>
+    <a href="#server-status">Server Status</a>
   </p>
 </p>
