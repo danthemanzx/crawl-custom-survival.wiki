@@ -21,16 +21,16 @@ Heroes play in survival mode and must defeat dungeon levels in order to win. Her
 - - `/spawn` Teleports the player to spawn. Heroes have a cooldown.
 - - `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
 - Gamemode Commands
-- `/ghost` Respawn as a Ghost in spectator mode.
-- `/help` Opens up the Mine-Crawl in game GUI help menu
-- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
-- `/premium` Opens up in game premium GUI menu
+- - `/ghost` Respawn as a Ghost in spectator mode.
+- - `/help` Opens up the Mine-Crawl in game GUI help menu
+- - `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
+- - `/premium` Opens up in game premium GUI menu
 - Hero Commands
-- `/bl [<list/reset>]` Allows selected items or blocks to be blacklisted from the players inventory, making it easier to manage.
-- - Hold the item you wish to blacklist and type `/blocklist` Easy as that! To remove an item from the blocklist simply click on it!
-- - List blacklisted items with `/blocklist list`.
-- `/home` Teleports the players to their bed if it exists. Heroes must pay one ender pearl to use.
-- `/recipes` Lists craft able spell recipes for Heroes.
+- - `/bl [<list/reset>]` Allows selected items or blocks to be blacklisted from the players inventory, making it easier to manage.
+- - - Hold the item you wish to blacklist and type `/blocklist` Easy as that! To remove an item from the blocklist simply click on it!
+- - - List blacklisted items with `/blocklist list`.
+- - `/home` Teleports the players to their bed if it exists. Heroes must pay one ender pearl to use.
+- - `/recipes` Lists craft able spell recipes for Heroes.
 - Ghost Commands
 - - `/artifacts` Opens up the Ghost artifacts in game GUI menu
 - - `/view` Toggles the mob model display while disguised
