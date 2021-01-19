@@ -26,7 +26,7 @@ _**Heroes**_ play in survival mode and must defeat dungeon levels in order to wi
 ## Teleportation Commands
 
 - `/spawn` Teleports the player to spawn. Heroes have a cooldown.
-- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
+- `/find [<player>]` Teleport to other players. Leaving the argument blank fill open the GUI. Heroes can teleport to other Heroes but it will cost an ender pearl.
 
 ## Hero Commands
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
