@@ -52,12 +52,12 @@ Heroes are able to purchase custom weapons and more at the shop using experience
 
 Heroes can purchase 50+ custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely.
 
-Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels. The Artifacts menu can be found in /shop in the top left corner
+Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels. The Artifacts menu can be found in **`/shop`** in the top left corner
 
 
 ![](https://www.crawl-survival.com/assets/Using+craftable+spells.png)
 
-Heroes can craft custom spells using raw materials bound with paper or books. Pull up the crafting recipes in game using the `/recipes` command. Once a spell is crafted, right click whilst in your hand to activate.
+Heroes can craft custom spells using raw materials bound with paper or books. Pull up the crafting recipes in game using the **`/recipes`** command. Once a spell is crafted, right click whilst in your hand to activate.
 
 * * *
 
