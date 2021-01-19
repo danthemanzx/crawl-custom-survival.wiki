@@ -16,11 +16,6 @@ Players must play as either a Hero or Ghost. Ghosts play in spectator mode with 
 Heroes play in survival mode and must defeat dungeon levels in order to win. Heroes are able to purchase custom kits, items and enchantments using experience levels. Heroes are also able to craft custom spells. Learn more at the server wiki page.
 
 * * *
-![](https://www.crawl-survival.com/assets/Up+to+10+Heroes.png)
-
-If a Hero dies they will respawn as a Ghost in spectator mode that can possess mobs/monsters.
-
-Heroes must make it to The End to slay the Ender Dragon by collecting enough artifacts inside the dungeons.
 ### Base Commands
 - `/spawn` Teleports the player to spawn. Heroes have a cooldown.
 - `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
@@ -28,6 +23,11 @@ Heroes must make it to The End to slay the Ender Dragon by collecting enough art
 - `/help` Opens up the Mine-Crawl in game GUI help menu
 - `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
 
+![](https://www.crawl-survival.com/assets/Up+to+10+Heroes.png)
+
+If a Hero dies they will respawn as a Ghost in spectator mode that can possess mobs/monsters.
+Heroes must make it to The End to slay the Ender Dragon by collecting enough artifacts inside the dungeons.
+Heroes are able to purchase custom weapons and more at the shop using experience levels
 
 ### Hero Commands
 
