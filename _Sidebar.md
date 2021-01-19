@@ -6,7 +6,7 @@
   <p align="center">
     Minecraft 1.16.3 Java Edition
     <br>
-    <a href="#hero-commands">Commands</a>
+    <a href="#gamemode-commands">Commands</a>
      ·
     <a href="#craftable-items">Artifacts & Items</a>
      ·
