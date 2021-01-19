@@ -49,9 +49,8 @@ Heroes are able to purchase custom weapons and more at the shop using experience
 - `/view` Toggles the mob model display while disguised
 
 * * *
-![](https://www.crawl-survival.com/assets/Custom+artifacts+&+items.png)
 
-### Custom Items
+![](https://www.crawl-survival.com/assets/Custom+artifacts+&+items.png)
 
 Heroes can purchase 50+ custom items, kits, effects, and more in the store. Everything costs experience levels, so spend wisely.
 
@@ -60,8 +59,6 @@ Ghosts can spawn monster bosses and upgrade them using artifacts that cost exper
 * * *
 
 ![](https://www.crawl-survival.com/assets/Using+craftable+spells.png)
-
-### Craftable Spells
 
 Heroes can craft custom spells using raw materials bound with paper or books. Pull up the crafting recipes in game using the **/recipes** command. Once a spell is crafted, right click whilst in your hand to activate.
 
