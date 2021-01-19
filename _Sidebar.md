@@ -4,7 +4,7 @@
   <h2 align="center"><em>play.crawl-survival.com</em></h2>
   </a>
   <p align="center">
-    Minecraft 1.16.3 Java Edition
+    Minecraft 1.16.4 Java Edition
     <br>
     <a href="#gamemode-commands">Commands</a>
      ·
