@@ -18,15 +18,15 @@ Heroes play in survival mode and must defeat dungeon levels in order to win. Her
 
 * * *
 
-### Teleportation Commands
-- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
-- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
-
 ### Gamemode Commands
 - `/ghost` Respawn as a Ghost in spectator mode.
 - `/help` Opens up the Mine-Crawl in game GUI help menu
 - `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
 - `/premium` Opens up in game premium GUI menu
+
+### Teleportation Commands
+- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
+- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
 
 ### Hero Commands
 - `/bl [<list/reset>]` Allows selected items or blocks to be blacklisted from the players inventory, making it easier to manage.
@@ -56,6 +56,7 @@ Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them.
 ### Ghost Commands
 
 * * *
+
 ![](https://www.crawl-survival.com/assets/Custom+artifacts+&+items.png)
 
 ### Custom Items
