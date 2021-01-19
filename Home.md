@@ -10,25 +10,13 @@ layout: wikiPage
 
 ### How to Play _(Minecraft 1.16.4 Java Edition)_
 
-This server features a custom game mode similar to manhunt where players must clear out dungeons while fighting monsters controlled by other players. Each dungeon has progressive levels with custom loot and bosses.
+This server features a custom game mode similar to manhunt where players (_**Heroes**_) must clear out dungeons while fighting monsters controlled by other players (_**Ghosts**_). Each dungeon has progressive levels with custom loot and bosses.
 
-Players must play as either a Hero or Ghost. Ghosts play in spectator mode with the ability to control mobs/monsters. Ghosts must kill a Hero, in order to become a Hero. Ghosts can unlock artifacts as well as spawn and upgrade monsters using experience levels.
+Players must play as either a _**Hero**_or _**Ghost**_. _**Ghosts**_ play in spectator mode with the ability to control mobs/monsters. _Ghosts_ must kill a Hero, in order to become a Hero. Ghosts can unlock artifacts as well as spawn and upgrade monsters using experience levels.
 
-Heroes play in survival mode and must defeat dungeon levels in order to win. Heroes are able to purchase custom kits, items and enchantments using experience levels. Heroes are also able to craft custom spells. Learn more at the server wiki page.
+_**Heroes**_ play in survival mode and must defeat dungeon levels in order to win. _Heroes_ are able to purchase custom kits, items and enchantments using experience levels. Heroes are also able to craft custom spells. Learn more at the server wiki page.
 
 * * *
-
-### Gamemode Commands
-
-
-- `/ghost` Respawn as a Ghost in spectator mode.
-- `/help` Opens up the Mine-Crawl in game GUI help menu
-- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
-- `/premium` Opens up in game premium GUI menu
-
-### Teleportation Commands
-- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
-- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
 
 ### Hero Commands
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
@@ -47,6 +35,18 @@ Heroes are able to purchase custom weapons and more at the shop using experience
 
 - `/artifacts` Opens up the Ghost artifacts in game GUI menu
 - `/view` Toggles the mob model display while disguised
+
+### Gamemode Commands
+
+- `/ghost` Respawn as a Ghost in spectator mode.
+- `/help` Opens up the Mine-Crawl in game GUI help menu
+- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
+- `/premium` Opens up in game premium GUI menu
+
+### Teleportation Commands
+
+- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
+- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
 
 * * *
 
