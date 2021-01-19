@@ -55,15 +55,6 @@ Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them.
 
 ### Ghost Commands
 
-*   **_/commands_** Opens gamemode command bar GUI with clickable menu
-*   **_/find (player), /f, /tpa_** Teleport to the closest Hero by default. Optional argument to teleport to a specific player.
-*   **_/help (2), /h_** /help 2 Opens a text menu of all commands
-*   **_/player, /play_** Turn player into a Hero (Survival Mode)
-*   **_/players_** Lists current Heroes
-*   **_/spawn (1/2/random)_** Teleports player to Spawn location. Costs one ender pearl for Heroes
-*   **_/store, /shop_** Opens up the store menu GUI. Click the top left corner to access **Artifacts**
-*   **_/view_** Toggles mob display model for ghosts. Often advised to enable this feature.
-
 * * *
 ![](https://www.crawl-survival.com/assets/Custom+artifacts+&+items.png)
 
