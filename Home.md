@@ -56,7 +56,6 @@ Heroes can purchase 50+ custom items, kits, effects, and more in the store. Ever
 
 Ghosts can spawn monster bosses and upgrade them using artifacts that cost experience levels. The Artifacts menu can be found in /shop in the top left corner
 
-* * *
 
 ![](https://www.crawl-survival.com/assets/Using+craftable+spells.png)
 
@@ -72,7 +71,7 @@ Heroes can craft custom spells using raw materials bound with paper or books. Pu
 <html>
 <ul>
   {% for post in site.posts %}
-    <hr><br> {{ post }} <br>
+    <br> {{ post }} <br>
   {% endfor %}
 </ul>
 </html>
