@@ -49,6 +49,7 @@ Heroes are able to purchase custom weapons and more at the shop using experience
 - `/view` Toggles the mob model display while disguised
 
 * * *
+![](https://www.crawl-survival.com/assets/Custom+artifacts+&+items.png)
 
 ### Custom Items
 
@@ -58,7 +59,7 @@ Ghosts can spawn monster bosses and upgrade them using artifacts that cost exper
 
 * * *
 
-#![](https://www.crawl-survival.com/assets/Using+craftable+spells.png)
+![](https://www.crawl-survival.com/assets/Using+craftable+spells.png)
 
 ### Craftable Spells
 
