@@ -18,6 +18,18 @@ _**Heroes**_ play in survival mode and must defeat dungeon levels in order to wi
 
 * * *
 
+### Gamemode Commands
+
+- `/ghost` Respawn as a Ghost in spectator mode.
+- `/help` Opens up the Mine-Crawl in game GUI help menu
+- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
+- `/premium` Opens up in game premium GUI menu
+
+### Teleportation Commands
+
+- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
+- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
+
 ### Hero Commands
 Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory. The slain Hero will become a Ghost.
 Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them. Use a creatures ability by Sneaking and (Left) clicking.
@@ -35,18 +47,6 @@ Heroes are able to purchase custom weapons and more at the shop using experience
 
 - `/artifacts` Opens up the Ghost artifacts in game GUI menu
 - `/view` Toggles the mob model display while disguised
-
-### Gamemode Commands
-
-- `/ghost` Respawn as a Ghost in spectator mode.
-- `/help` Opens up the Mine-Crawl in game GUI help menu
-- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
-- `/premium` Opens up in game premium GUI menu
-
-### Teleportation Commands
-
-- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
-- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
 
 * * *
 
