@@ -35,8 +35,8 @@ Upon a Ghost killing a Hero: The Ghost will take the Heroes place and inventory.
 Ghosts spawn in spectator mode and can possess mobs by (Right) clicking on them. Use a creatures ability by Sneaking and (Left) clicking.
 
 - `/bl [<list/reset>]`  Allows selected items or blocks to be blacklisted from the players inventory, making it easier to manage.
- - Hold the item you wish to blacklist and type `/blocklist` Easy as that! To remove an item from the blocklist simply click on it!
- - List blacklisted items with `/blocklist list`.
+-- Hold the item you wish to blacklist and type `/blocklist` Easy as that! To remove an item from the blocklist simply click on it!
+-- List blacklisted items with `/blocklist list`.
 - `/home`  Teleports the players to their bed if it exists. Heroes must pay one ender pearl to use.
 - `/recipes`  Lists craft able spell recipes for Heroes.
 
