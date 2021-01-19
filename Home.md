@@ -18,22 +18,25 @@ Heroes play in survival mode and must defeat dungeon levels in order to win. Her
 * * *
 ![](https://www.crawl-survival.com/assets/Up+to+10+Heroes.png)
 
-If a player dies(or disconnects) as a Hero, they will become a Ghost, and their Hero slot (and inventory) is given to another player.
+If a Hero dies they will respawn as a Ghost in spectator mode that can possess mobs/monsters.
 
-Heroes must make it to The End to slay the Ender Dragon. The player to retrieve the Egg will be rewarded champion
+Heroes must make it to The End to slay the Ender Dragon by collecting enough artifacts inside the dungeons.
+### Base Commands
+- `/spawn` Teleports the player to spawn. Heroes have a cooldown.
+- `/find` Teleport to Heroes. Heroes can teleport to other Heroes but it will cost an ender pearl.
+- `/ghost` Respawn as a Ghost in spectator mode.
+- `/help` Opens up the Mine-Crawl in game GUI help menu
+- `/hero` Respawn as a Hero at spawn (or bed) in survival mode.
+
 
 ### Hero Commands
 
-*   **_/chest_** Opens up the player's ender chest. Costs one ender pearl for Heroes.
-*   **_/chunk (add/remove) (player)_** Display world chunk information such as chunk id, owner, players allowed, and access allowed. Optional arguments to add or remove players access
-*   **_/commands_** Opens gamemode command bar GUI with clickable menu
-*   **_/find (player), /f, /tpa_** Teleport to the closest Hero by default. Optional argument to teleport to a specific player. Costs one ender pearl for Heroes.
-*   **_/ghost, /spectate, /s_** Turns player into a ghost (spectator mode). Limited use for Heroes.
-*   **_/help (2), /h_** /help 2 Opens a text menu of all commands
-*   **_/home_** Teleports player to their bed's location. Costs one ender pearl for Heroes.
-*   **_/recipes_** Opens up the spell recipes GUI
-*   **_/spawn, /spawn (1/2/random)_** Teleports player to Spawn location. Costs one ender pearl for Heroes
-*   **_/store, /shop_** Opens up the store menu GUI
+- `/bl [<list/reset>]` Allows selected items or blocks to be blacklisted from the players inventory, making it easier to manage.
+- - Hold the item you wish to blacklist and type `/blocklist` Easy as that! To remove an item from the blocklist simply click on it!
+- - List blacklisted items with `/blocklist list`.
+- `/home` Teleports the players to their bed if it exists. Heroes must pay one ender pearl to use.
+- `/recipes` Lists craft able spell recipes for Heroes.
+
 
 * * *
 ![](https://www.crawl-survival.com/assets/Up+to+30+Ghosts.png)
