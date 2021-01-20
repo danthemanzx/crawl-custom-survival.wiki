@@ -18,11 +18,11 @@ _**Heroes**_ play in survival mode and must defeat dungeon levels in order to wi
 
 ## Gamemode Commands
 
+- **`/find [<player>]`** Teleport to other players. Leaving the argument blank fill open the GUI. Heroes can teleport to other Heroes but it will cost an ender pearl.
 - **`/ghost`** Respawn as a Ghost in spectator mode.
 - **`/help`** Opens up the Mine-Crawl in game GUI help menu
 - **`/hero`** Respawn as a Hero at spawn (or bed) in survival mode.
 - **`/premium`** Opens up in game premium GUI menu
-- **`/find [<player>]`** Teleport to other players. Leaving the argument blank fill open the GUI. Heroes can teleport to other Heroes but it will cost an ender pearl.
 - **`/spawn`** Teleports the player to spawn. Heroes have a cooldown.
 
 ## Hero Commands
