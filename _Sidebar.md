@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.crawl-survival.com/assets/server-icon.png?raw=true" alt="Crawl Custom Survival Wiki" width=72 height=72>
+  <img src="https://www.crawl-survival.com/assets/server-icon.png?raw=true">
   <h1 align="center">Mine Crawl</h1>
   <a href="https://crawl-survival.com">
   <h2 align="center"><em>play.crawl-survival.com</em></h2>
