@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://www.crawl-survival.com/assets/server-icon.png?raw=true">
-  <h1 align="center">Mine Crawl</h1>
   <a href="https://crawl-survival.com">
+  <h1 align="center"><em>play.crawl-survival.com</em></h1>
   <h2 align="center"><em>play.crawl-survival.com</em></h2>
   </a>
   <p align="center">
