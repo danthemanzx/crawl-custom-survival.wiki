@@ -11,7 +11,7 @@ layout: wikiPage
   float: right;
 }
 div {
-  margin: 5px;
+  margin: 10px;
 }
 </style>
 
