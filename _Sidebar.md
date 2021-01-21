@@ -7,5 +7,5 @@
 <h3 align="center">
     |  <a href="#gamemode-commands">Commands</a>
     |  <a href="#ghost-commands">Custom Lore</a>
-    |  <a href="#server-updates">Updates</a> |
+        |  <a href="#server-updates">Updates</a> |
 </h3>
